@@ -1,0 +1,23 @@
+# IDE
+.idea/
+*.iml
+
+# Java / Maven
+target/
+*.class
+*.log
+
+# Node
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# 环境与密钥配置（真实配置不提交，参考 application.example.yml）
+.env
+.env.*
+!.env.example
+ai-springboot/src/main/resources/application.yml
+
+# 本地资料（课件、安装包、SQL 数据备份）
+资料/
